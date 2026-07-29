@@ -1,0 +1,21 @@
+# Environment / secrets
+.env
+utils/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+env/
+*.egg-info/
+
+# Generated application data (personal outputs, not project code)
+data/applications_log.csv
+data/cover_letters/*.txt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
